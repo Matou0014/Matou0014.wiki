@@ -1,7 +1,7 @@
 ![Windows](https://img.shields.io/badge/Windows-blue.svg?style=for-the-badge&logo=Windows)
 ![Python](https://img.shields.io/badge/Python-3.7.3-yellow.svg?style=for-the-badge&logo=Python)
 
-## Table of Contents
+### Table of Contents
 
 - [Prerequisites](#prerequisites)
   * [Discord bot](#discord-bot)
@@ -13,18 +13,16 @@
   * [Bat file](#bat-file-1)
 - [Footer](#footer)
 
-***
-
 # Prerequisites
-* Download the latest [Modmail](https://github.com/kyb3r/modmail) version.
-* Download the latest [Logviewer](https://github.com/kyb3r/logviewer) version.
-* Download & Install [Python 3.7.3](https://www.google.com/url?q=https%3A%2F%2Fwww.python.org%2Fdownloads%2Frelease%2Fpython-375%2F&sa=D&sntz=1&usg=AFQjCNE5AnsvnQRXisW-_Uh47wxIzvGDaw).
-* Download & Install [MongoDB Community Server](https://www.google.com/url?q=https%3A%2F%2Fwww.mongodb.com%2Fdownload-center%2Fcommunity&sa=D&sntz=1&usg=AFQjCNFU-fpb7xWDrV5bc2uV1EnWlBBGHw).
-* Download & Install [Visual Studio 2019 Community](https://www.google.com/url?q=https%3A%2F%2Fvisualstudio.microsoft.com%2Fdownloads%2F&sa=D&sntz=1&usg=AFQjCNFQc48joeCiKDh3TzNYVb4OvvwYQw) with C++ Build tools.
-* Create a [Discord application](https://www.google.com/url?q=https%3A%2F%2Fdiscordapp.com%2Fdevelopers%2Fapplications%2F&sa=D&sntz=1&usg=AFQjCNGlHiup7mAt50nnIMKScGCFsKMfJg) for the bot.
+Download each latest version of the following:
+* [Modmail](https://github.com/kyb3r/modmail)
+* [Logviewer](https://github.com/kyb3r/logviewer)
+* [Python 3.7.3](https://www.google.com/url?q=https%3A%2F%2Fwww.python.org%2Fdownloads%2Frelease%2Fpython-375%2F&sa=D&sntz=1&usg=AFQjCNE5AnsvnQRXisW-_Uh47wxIzvGDaw)
+* [MongoDB Community Server](https://www.google.com/url?q=https%3A%2F%2Fwww.mongodb.com%2Fdownload-center%2Fcommunity&sa=D&sntz=1&usg=AFQjCNFU-fpb7xWDrV5bc2uV1EnWlBBGHw)
+* [Visual Studio 2019 Community](https://www.google.com/url?q=https%3A%2F%2Fvisualstudio.microsoft.com%2Fdownloads%2F&sa=D&sntz=1&usg=AFQjCNFQc48joeCiKDh3TzNYVb4OvvwYQw) with C++ Build tools.
 
 ### Discord Bot
-1. Create an application and give it a name:
+1. Create a [Discord application](https://www.google.com/url?q=https%3A%2F%2Fdiscordapp.com%2Fdevelopers%2Fapplications%2F&sa=D&sntz=1&usg=AFQjCNGlHiup7mAt50nnIMKScGCFsKMfJg)and give it a name:
 
 ![](https://camo.githubusercontent.com/8eb3f9ca595d8b0a72edbf9a967a99919d696238ac5cf7e49ca31efc34282b0e/68747470733a2f2f692e696d6775722e636f6d2f7354736b36777a2e706e67)
 
